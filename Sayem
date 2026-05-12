@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>গুরুত্বপূর্ণ রচনা সমূহ</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        header{
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container{
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .essay{
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: darkgreen;
+        }
+
+        footer{
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button{
+            background: green;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>গুরুত্বপূর্ণ বাংলা রচনা সমূহ</h1>
+        <p>HTML দিয়ে তৈরি একটি সুন্দর রচনা ওয়েবসাইট</p>
+    </header>
+
+    <div class="container">
+
+        <!-- গরুর রচনা -->
+        <div class="essay">
+            <h2>গরুর রচনা</h2>
+
+            <p>
+                গরু একটি গৃহপালিত উপকারী প্রাণী। বাংলাদেশের প্রায় সব গ্রামেই গরু দেখা যায়।
+                গরু আমাদের দুধ দেয়। এই দুধ থেকে দই, মাখন ও ঘি তৈরি করা হয়।
+                কৃষকেরা জমি চাষের কাজে গরু ব্যবহার করে। 
+                গরুর গোবর জ্বালানি ও সার হিসেবে ব্যবহৃত হয়।
+                তাই গরু মানুষের অত্যন্ত উপকারী বন্ধু।
+            </p>
+
+            <button>আরও পড়ুন</button>
+        </div>
+
+        <!-- ছাত্রজীবন -->
+        <div class="essay">
+            <h2>ছাত্রজীবন</h2>
+
+            <p>
+                ছাত্রজীবন মানুষের জীবনের সবচেয়ে গুরুত্বপূর্ণ সময়।
+                এই সময় জ্ঞান অর্জনের উপযুক্ত সময়।
+                একজন ছাত্রকে নিয়মিত পড়াশোনা করতে হয় এবং শৃঙ্খলাবদ্ধ জীবন যাপন করতে হয়।
+                ভবিষ্যতের সফল জীবন গঠনের ভিত্তি হলো ছাত্রজীবন।
+            </p>
+
+            <button>আরও পড়ুন</button>
+        </div>
+
+        <!-- বাংলাদেশের প্রাকৃতিক সৌন্দর্য -->
+        <div class="essay">
+            <h2>বাংলাদেশের প্রাকৃতিক সৌন্দর্য</h2>
+
+            <p>
+                বাংলাদেশ একটি প্রাকৃতিক সৌন্দর্যে ভরপুর দেশ।
+                এখানে রয়েছে নদী, পাহাড়, বন ও সবুজ মাঠ।
+                ছয় ঋতুর এই দেশে প্রকৃতি সবসময় নতুন রূপে সেজে ওঠে।
+                বিশ্বের মানুষ বাংলাদেশের সৌন্দর্যে মুগ্ধ হয়।
+            </p>
+
+            <button>আরও পড়ুন</button>
+        </div>
+
+        <!-- বিজ্ঞান -->
+        <div class="essay">
+            <h2>দৈনন্দিন জীবনে বিজ্ঞান</h2>
+
+            <p>
+                বিজ্ঞান মানুষের জীবনকে সহজ করেছে।
+                মোবাইল, কম্পিউটার, ইন্টারনেট, চিকিৎসা সবক্ষেত্রেই বিজ্ঞানের অবদান রয়েছে।
+                বিজ্ঞান ছাড়া আধুনিক সভ্যতা কল্পনা করা যায় না।
+            </p>
+
+            <button>আরও পড়ুন</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 গুরুত্বপূর্ণ রচনা ওয়েবসাইট</p>
+    </footer>
+
+</body>
+</html>
